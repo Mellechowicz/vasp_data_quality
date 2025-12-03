@@ -1,3 +1,41 @@
+# VASP output files
+*OUTCAR*
+*CONTCAR*
+*OSZICAR*
+*IBZKPT*
+*WAVECAR*
+*CHGCAR*
+*XDATCAR*
+*EIGENVAL*
+*DOSCAR*
+*PCDAT*
+*PROCAR*
+*LOCPOT*
+*POTCAR*
+*REPORT*
+*vasprun.xml*
+*vaspout.h5*
+
+# Figures
+*.png
+*.jpg
+*.jpeg
+*.tiff
+*.bmp
+*.gif
+*.svg
+*.pdf
+*.eps
+*.ps
+*.ai
+*.cdr
+*.indd
+*.raw
+*.xcf
+*.ico
+*.webp
+
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
